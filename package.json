@@ -1,0 +1,12 @@
+{
+  "name": "teamflow-mysql-assignment",
+  "version": "1.0.0",
+  "description": "TeamFlow is a full-stack role-based task management application built using **Node.js, Express.js, React, and MySQL**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
